@@ -1,0 +1,5 @@
+34;Mayıs;250;False
+12;Mayıs;180;True
+20;Nisan;300;True
+23;Mart;200;True
+5;Aralık;100;False

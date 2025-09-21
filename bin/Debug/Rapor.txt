@@ -1,0 +1,5 @@
+[RAPOR] Daire: 34, Ay: Mayıs, Tutar: 250, Durum: Ödenmedi
+[RAPOR] Daire: 12, Ay: Mayıs, Tutar: 180, Durum: Ödendi
+[RAPOR] Daire: 20, Ay: Nisan, Tutar: 300, Durum: Ödendi
+[RAPOR] Daire: 23, Ay: Mart, Tutar: 200, Durum: Ödendi
+[RAPOR] Daire: 5, Ay: Aralık, Tutar: 100, Durum: Ödenmedi
